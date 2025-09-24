@@ -1,0 +1,22 @@
+.contactinfo {
+    width: 16rem;
+    display: flex;
+    flex-wrap: wrap;
+    margin: 1rem;
+    padding: 0;
+    justify-content: space-between;
+    justify-self: center;
+}
+
+.reason {
+    height: 5rem;
+}
+
+form{
+    background-color: #fff;
+    padding-left: .15rem;
+}
+
+.button {
+    background-color: #eee;
+}

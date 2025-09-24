@@ -1,0 +1,55 @@
+/* Testimonials */
+.container {
+    border: .125rem solid #000000;
+    background-color: #eee;
+    border-radius: 8px;
+    padding: 1rem;
+    margin: 1rem 8px;
+    margin-bottom: 2rem;
+    padding-bottom: .35rem;
+    display: grid;
+    align-items: center;
+}
+
+.container img {
+    float: left;
+    margin-right: .5rem;
+    border-radius: 65%;
+}
+
+.container span {
+    font-size: 1.2rem;
+    margin-right: .8125rem;
+}
+
+details{
+    padding: 1rem;
+    margin-left: -.5rem;
+    justify-self: center;
+}
+
+details[open] summary{
+    justify-self:center;
+}
+
+.image{
+    justify-self: center;
+}
+
+/* Change for desktop */
+@media (min-width: 50em) {
+    .container{
+        text-align: center;
+        margin: 2rem 15rem;
+    }
+
+    .container img {
+        margin: auto;
+        float: none;
+        display: block;
+    }
+
+   h4{
+    justify-self: center;
+   }
+}
