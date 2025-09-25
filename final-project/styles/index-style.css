@@ -25,6 +25,12 @@
 details{
     padding: 1rem;
     margin-left: -.5rem;
+    display: grid;
+    justify-self: center;
+    background-color: #00ff8866;
+}
+
+summary{
     justify-self: center;
 }
 
@@ -47,6 +53,10 @@ details[open] summary{
         margin: auto;
         float: none;
         display: block;
+    }
+
+    h2{
+        margin-left: 43rem;
     }
 
    h4{

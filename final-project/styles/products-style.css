@@ -1,0 +1,23 @@
+h2{
+     margin-left: 4rem;
+}
+
+
+table{
+    background-color:#00ff8866;
+    padding-right: .375rem;
+}
+
+
+
+
+
+@media (min-width: 50em) {
+    table{
+        margin-left: 25%;
+
+    }
+    h2{
+        margin: 0;
+    }
+}

@@ -2,21 +2,61 @@
     width: 16rem;
     display: flex;
     flex-wrap: wrap;
-    margin: 1rem;
+    margin: 1rem 4rem;
     padding: 0;
     justify-content: space-between;
     justify-self: center;
 }
 
 .reason {
-    height: 5rem;
+    height: 10rem;
 }
 
+.reason input {
+    height: 8rem;
+}
+
+
 form{
-    background-color: #fff;
+    background-color: #00ff8866;
     padding-left: .15rem;
 }
 
 .button {
     background-color: #eee;
+    border-radius: 10px;
+}
+
+.button:hover{
+    background-color: yellow;
+}
+
+.inputs{
+    background-color: #eee;
+    border-radius: 10px;
+}
+
+
+.inputs:hover{
+    background-color: yellow;
+    cursor: pointer;
+    border-radius: 10px;
+}
+
+
+
+
+@media (min-width:50em){
+    .contactinfo{
+        margin-left: 40%;
+    }
+
+    .reason{
+        height: 12rem;
+    }
+
+    .reason input{
+        height: 10rem;
+    }
+
 }
